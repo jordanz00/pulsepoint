@@ -1,0 +1,11 @@
+{
+  "id": "msg-mvzk56l8-xg9bw5",
+  "from": "orchestrator",
+  "to": "developer-agent",
+  "subject": "New task: risk: Hospital association advocacy",
+  "body": "lib/advocacy-dashboard.ts: * Advocacy dashboard stats — hospital-association rollups from MemberCore (real tenant data).",
+  "refs": [
+    "task-mvzk56k5-ueo75e"
+  ],
+  "createdAt": "2026-11-02T17:53:32.828Z"
+}
