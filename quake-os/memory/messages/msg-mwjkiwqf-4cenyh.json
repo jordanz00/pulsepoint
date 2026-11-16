@@ -1,0 +1,15 @@
+{
+  "id": "msg-mwjkiwqf-4cenyh",
+  "from": "qa-agent",
+  "to": "auditor-agent",
+  "subject": "QA checklist ready",
+  "body": "Run pnpm quake:gates for 5 tasks.",
+  "refs": [
+    "task-mwjkivs7-21ljvb",
+    "task-mwjkivr2-mb1whj",
+    "task-mwjkivql-hxd7db",
+    "task-mwjkiwi3-pkjbxv",
+    "task-mwjkiwik-4jauvq"
+  ],
+  "createdAt": "2026-11-16T17:59:36.759Z"
+}
