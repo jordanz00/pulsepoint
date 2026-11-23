@@ -1,5 +1,27 @@
 [
   {
+    "id": "exec-mwtoouvg-od3xwv",
+    "workflowId": "corporation-cycle",
+    "agentIds": [
+      "research-agent",
+      "architecture-agent",
+      "product-agent",
+      "developer-agent",
+      "qa-agent",
+      "auditor-agent",
+      "ceo-agent",
+      "cto-agent",
+      "compliance-agent",
+      "healthcare-sme-agent",
+      "hospital-association-agent",
+      "documentation-agent"
+    ],
+    "taskIds": [],
+    "status": "completed",
+    "startedAt": "2026-11-23T19:53:54.508Z",
+    "completedAt": "2026-11-23T19:53:55.618Z"
+  },
+  {
     "id": "exec-mwjkiv82-su0x91",
     "workflowId": "corporation-cycle",
     "agentIds": [
@@ -3231,21 +3253,5 @@
     "status": "completed",
     "startedAt": "2026-06-09T00:00:46.407Z",
     "completedAt": "2026-06-09T00:00:50.489Z"
-  },
-  {
-    "id": "exec-mq5vj7ri-1vj05c",
-    "workflowId": "daily-cycle",
-    "agentIds": [
-      "research-agent",
-      "architecture-agent",
-      "product-agent",
-      "developer-agent",
-      "qa-agent",
-      "auditor-agent"
-    ],
-    "taskIds": [],
-    "status": "completed",
-    "startedAt": "2026-06-09T00:00:46.350Z",
-    "completedAt": "2026-06-09T00:00:50.924Z"
   }
 ]

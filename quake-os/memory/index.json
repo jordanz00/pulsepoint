@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-16T17:59:36.932Z",
+  "updatedAt": "2026-11-23T19:53:55.613Z",
   "entries": [
     {
       "id": "req-mq7fa9qm-n36xf9",
@@ -848,7 +848,7 @@
       "id": "BL-009",
       "category": "tasks",
       "title": "Hospital association full AMS — executive data + liquid glass",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-hospital-association",
@@ -861,7 +861,7 @@
       "id": "BL-010",
       "category": "tasks",
       "title": "All modules polish — P1 UI + global liquid glass Pass 4",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "pulse-glass-ui",
@@ -873,7 +873,7 @@
       "id": "BL-011",
       "category": "tasks",
       "title": "Demo DB schema drift guard",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-backend",
@@ -884,7 +884,7 @@
       "id": "BL-012",
       "category": "tasks",
       "title": "Protech 1k import stress fixture",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-ams-specialist",
@@ -895,7 +895,7 @@
       "id": "BL-013",
       "category": "tasks",
       "title": "Staging preflight script (Sprint A prep)",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-coo",
@@ -906,7 +906,7 @@
       "id": "BL-014",
       "category": "tasks",
       "title": "Communities document library demo seed",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-frontend"
@@ -916,7 +916,7 @@
       "id": "BL-015",
       "category": "tasks",
       "title": "Advocacy take-action Playwright E2E (submit path)",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa",
@@ -927,7 +927,7 @@
       "id": "BL-016",
       "category": "tasks",
       "title": "Supportability gate rows — Commerce, Giving, Engage",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-coo",
@@ -938,7 +938,7 @@
       "id": "BL-017",
       "category": "tasks",
       "title": "Stripe webhook local replay doc",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-backend",
@@ -949,7 +949,7 @@
       "id": "BL-018",
       "category": "tasks",
       "title": "E2E required CI check documentation",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa"
@@ -959,7 +959,7 @@
       "id": "BL-019",
       "category": "tasks",
       "title": "Quake OS KG + research stale task cleanup",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-continuous-runner"
@@ -969,7 +969,7 @@
       "id": "BL-020",
       "category": "tasks",
       "title": "Learn enrollment + CE transcript export",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-ams-specialist",
@@ -980,7 +980,7 @@
       "id": "BL-021",
       "category": "tasks",
       "title": "Engage audience tag filter + send failure exceptions",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-backend",
@@ -991,7 +991,7 @@
       "id": "BL-022",
       "category": "tasks",
       "title": "Commerce finance CSV export parity tests",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa",
@@ -1002,7 +1002,7 @@
       "id": "BL-023",
       "category": "tasks",
       "title": "Insights snapshot metric parity guard",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-analytics",
@@ -1013,7 +1013,7 @@
       "id": "BL-025",
       "category": "tasks",
       "title": "Healthcare AMS Wave 1 — advocacy issue hub + learn workforce",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-orchestrator",
@@ -1025,7 +1025,7 @@
       "id": "BL-026",
       "category": "tasks",
       "title": "Wave 2 — virtual career fair booths + hosted video",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-frontend",
@@ -1036,7 +1036,7 @@
       "id": "BL-027",
       "category": "tasks",
       "title": "Wave 3 — legislative feed + Protech GL parity slice",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-integrations",
@@ -1047,7 +1047,7 @@
       "id": "BL-028",
       "category": "tasks",
       "title": "Member profile CE transcript download",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-frontend",
@@ -1058,7 +1058,7 @@
       "id": "BL-029",
       "category": "tasks",
       "title": "Giving export parity helpers + tests",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa",
@@ -1069,7 +1069,7 @@
       "id": "BL-030",
       "category": "tasks",
       "title": "Commerce webhook idempotency guard",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-security",
@@ -1080,7 +1080,7 @@
       "id": "BL-031",
       "category": "tasks",
       "title": "Renewals pulse + CSV export + cron gate label",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-frontend",
@@ -1091,7 +1091,7 @@
       "id": "BL-032",
       "category": "tasks",
       "title": "Commerce mark-paid helper + webhook refactor",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-backend",
@@ -1102,7 +1102,7 @@
       "id": "BL-033",
       "category": "tasks",
       "title": "Communities document link MVP",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-backend",
@@ -1113,7 +1113,7 @@
       "id": "BL-034",
       "category": "tasks",
       "title": "Executive KPI number — marketing previews",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "pulse-glass-ui",
@@ -1124,7 +1124,7 @@
       "id": "BL-035",
       "category": "tasks",
       "title": "Quake Execute full ship workflow",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-continuous-runner",
@@ -1135,7 +1135,7 @@
       "id": "BL-036",
       "category": "tasks",
       "title": "Portfolio closure wave — walkthrough, board pack, public routes",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-orchestrator",
@@ -1147,7 +1147,7 @@
       "id": "BL-037",
       "category": "tasks",
       "title": "Portal self-service CE transcript",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-frontend",
@@ -1158,7 +1158,7 @@
       "id": "BL-038",
       "category": "tasks",
       "title": "Board pack leadership loop follow-up",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-product-manager",
@@ -1169,7 +1169,7 @@
       "id": "BL-039",
       "category": "tasks",
       "title": "Why PulsePoint flagship layout + Recharts container polish",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "pulse-glass-ui",
@@ -1180,7 +1180,7 @@
       "id": "BL-040",
       "category": "tasks",
       "title": "Giving campaign detail export parity (DB integration)",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa",
@@ -1191,7 +1191,7 @@
       "id": "BL-041",
       "category": "tasks",
       "title": "Portal transcript export unit tests",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa",
@@ -1202,7 +1202,7 @@
       "id": "BL-042",
       "category": "tasks",
       "title": "Communities post form on admin space detail",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-frontend",
@@ -1213,7 +1213,7 @@
       "id": "BL-043",
       "category": "tasks",
       "title": "Giving campaign-scoped CSV export action",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-revenue",
@@ -1224,7 +1224,7 @@
       "id": "BL-044",
       "category": "tasks",
       "title": "Learn supportability sign-off rows",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-qa",
@@ -1235,7 +1235,7 @@
       "id": "BL-045",
       "category": "tasks",
       "title": "Quake automation gate timeout fix",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-continuous-runner",
@@ -1246,7 +1246,7 @@
       "id": "BL-046",
       "category": "tasks",
       "title": "Enterprise health system governance — hierarchy + rollups",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-hospital-association",
@@ -1259,7 +1259,7 @@
       "id": "BL-047",
       "category": "tasks",
       "title": "Quake OS corporation — GitHub Action + handoff CLI",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-orchestrator",
@@ -1270,7 +1270,7 @@
       "id": "BL-048",
       "category": "tasks",
       "title": "Top 20 feature showcase hub",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-product-manager",
@@ -1282,7 +1282,7 @@
       "id": "BL-049",
       "category": "tasks",
       "title": "Flagship 5 hub + marketing + claims",
-      "createdAt": "2026-11-16T17:59:33.051Z",
+      "createdAt": "2026-11-23T19:53:54.157Z",
       "path": "knowledge/tasks.db",
       "tags": [
         "quake-os-product-manager",
@@ -23920,6 +23920,1033 @@
       "category": "lessons",
       "title": "Corporation cycle corp-mwjkiwv0-u80ki7",
       "createdAt": "2026-11-16T17:59:36.932Z",
+      "path": "knowledge/lessons.db",
+      "tags": [
+        "corporation-cycle",
+        "revise"
+      ]
+    },
+    {
+      "id": "dec-mwtoouv3-lai1vd",
+      "category": "decisions",
+      "title": "Quake OS bootstrap",
+      "agentId": "ceo-agent",
+      "createdAt": "2026-11-23T19:53:54.495Z",
+      "path": "knowledge/decisions.db"
+    },
+    {
+      "id": "task-mwtoouvj-ujzenk",
+      "category": "tasks",
+      "title": "Advance Emergency Management to alpha",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.511Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "ams-roadmap",
+        "auto-backlog",
+        "emergency_management"
+      ]
+    },
+    {
+      "id": "msg-mwtoouvr-sjrigl",
+      "category": "messages",
+      "title": "New task: Advance Emergency Management to alpha",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.519Z",
+      "path": "quake-os/memory/messages/msg-mwtoouvr-sjrigl.json"
+    },
+    {
+      "id": "task-mwtoouvz-o7wzuq",
+      "category": "tasks",
+      "title": "Advance Workforce & Clinical Affairs to alpha",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.527Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "ams-roadmap",
+        "auto-backlog",
+        "workforce_clinical"
+      ]
+    },
+    {
+      "id": "msg-mwtoouw8-zt4395",
+      "category": "messages",
+      "title": "New task: Advance Workforce & Clinical Affairs to alpha",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.536Z",
+      "path": "quake-os/memory/messages/msg-mwtoouw8-zt4395.json"
+    },
+    {
+      "id": "task-mwtoouwf-64i108",
+      "category": "tasks",
+      "title": "Advance Security, Compliance & Governance to alpha",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.543Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "ams-roadmap",
+        "auto-backlog",
+        "security_governance"
+      ]
+    },
+    {
+      "id": "msg-mwtoouwm-bedhrc",
+      "category": "messages",
+      "title": "New task: Advance Security, Compliance & Governance to alpha",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.550Z",
+      "path": "quake-os/memory/messages/msg-mwtoouwm-bedhrc.json"
+    },
+    {
+      "id": "task-mwtoouwu-k32aww",
+      "category": "tasks",
+      "title": "Advance Integrations to alpha",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.558Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "ams-roadmap",
+        "auto-backlog",
+        "integrations"
+      ]
+    },
+    {
+      "id": "msg-mwtooux1-br3f5q",
+      "category": "messages",
+      "title": "New task: Advance Integrations to alpha",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.565Z",
+      "path": "quake-os/memory/messages/msg-mwtooux1-br3f5q.json"
+    },
+    {
+      "id": "task-mwtoouxa-ni47os",
+      "category": "tasks",
+      "title": "Advance Automation & AI to alpha",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.574Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "ams-roadmap",
+        "auto-backlog",
+        "automation_ai"
+      ]
+    },
+    {
+      "id": "msg-mwtoouxh-3cfgeu",
+      "category": "messages",
+      "title": "New task: Advance Automation & AI to alpha",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.581Z",
+      "path": "quake-os/memory/messages/msg-mwtoouxh-3cfgeu.json"
+    },
+    {
+      "id": "task-mwtoouxo-m56fp0",
+      "category": "tasks",
+      "title": "Roadmap: Finance & Accounting",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.588Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "ams-roadmap",
+        "roadmap",
+        "finance_accounting"
+      ]
+    },
+    {
+      "id": "msg-mwtoouxw-fdbbz6",
+      "category": "messages",
+      "title": "New task: Roadmap: Finance & Accounting",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.596Z",
+      "path": "quake-os/memory/messages/msg-mwtoouxw-fdbbz6.json"
+    },
+    {
+      "id": "task-mwtoouy3-fqvrcp",
+      "category": "tasks",
+      "title": "Maintain honest Live/Alpha/Roadmap labels per docs/PRODUCT-CLAIMS.md",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.603Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "research",
+        "res-mq1o002c-3zzkwb"
+      ]
+    },
+    {
+      "id": "msg-mwtoouyb-rvhcyz",
+      "category": "messages",
+      "title": "New task: Maintain honest Live/Alpha/Roadmap labels per docs/PRODUCT-CLAIMS.md",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.611Z",
+      "path": "quake-os/memory/messages/msg-mwtoouyb-rvhcyz.json"
+    },
+    {
+      "id": "task-mwtoouyi-6rjc3s",
+      "category": "tasks",
+      "title": "Ship public take-action form with validation",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.619Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "research",
+        "res-mq1o002e-yi540s"
+      ]
+    },
+    {
+      "id": "msg-mwtoouyq-4ew61h",
+      "category": "messages",
+      "title": "New task: Ship public take-action form with validation",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.626Z",
+      "path": "quake-os/memory/messages/msg-mwtoouyq-4ew61h.json"
+    },
+    {
+      "id": "task-mwtoouyx-t47xzm",
+      "category": "tasks",
+      "title": "Define CE credit schema in requirements registry",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.633Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "research",
+        "res-mq1o002f-ixlccp"
+      ]
+    },
+    {
+      "id": "msg-mwtoouz5-a8k7ge",
+      "category": "messages",
+      "title": "New task: Define CE credit schema in requirements registry",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.641Z",
+      "path": "quake-os/memory/messages/msg-mwtoouz5-a8k7ge.json"
+    },
+    {
+      "id": "task-mwtoouzd-fapoz6",
+      "category": "tasks",
+      "title": "Bulk member→hospital assignment (BL-006)",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.649Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "research",
+        "res-mq1o002j-ic10bf"
+      ]
+    },
+    {
+      "id": "msg-mwtoouzk-i7ni45",
+      "category": "messages",
+      "title": "New task: Bulk member→hospital assignment (BL-006)",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.656Z",
+      "path": "quake-os/memory/messages/msg-mwtoouzk-i7ni45.json"
+    },
+    {
+      "id": "task-mwtoouzr-imqcic",
+      "category": "tasks",
+      "title": "Keep PAC marketing labeled illustrative",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.663Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "research",
+        "res-mq1o002o-lbi00z"
+      ]
+    },
+    {
+      "id": "msg-mwtoouzz-xal1dx",
+      "category": "messages",
+      "title": "New task: Keep PAC marketing labeled illustrative",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.671Z",
+      "path": "quake-os/memory/messages/msg-mwtoouzz-xal1dx.json"
+    },
+    {
+      "id": "task-mwtoov06-1chtk8",
+      "category": "tasks",
+      "title": "Extend AI helpers modularly",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.678Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "research",
+        "res-mq1o002w-skoyom"
+      ]
+    },
+    {
+      "id": "msg-mwtoov0h-3g88dx",
+      "category": "messages",
+      "title": "New task: Extend AI helpers modularly",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.689Z",
+      "path": "quake-os/memory/messages/msg-mwtoov0h-3g88dx.json"
+    },
+    {
+      "id": "task-mwtoov5u-ngkho9",
+      "category": "tasks",
+      "title": "risk: Hospital association advocacy",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.882Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "recommendation",
+        "rec-mwjkivwx-myymv6"
+      ]
+    },
+    {
+      "id": "msg-mwtoov65-5iew5a",
+      "category": "messages",
+      "title": "New task: risk: Hospital association advocacy",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.893Z",
+      "path": "quake-os/memory/messages/msg-mwtoov65-5iew5a.json"
+    },
+    {
+      "id": "task-mwtoov6q-zqwjlq",
+      "category": "tasks",
+      "title": "risk: Membership scale and security",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.914Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "recommendation",
+        "rec-mwjkivxt-htj5nw"
+      ]
+    },
+    {
+      "id": "msg-mwtoov6x-mfz1w5",
+      "category": "messages",
+      "title": "New task: risk: Membership scale and security",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.921Z",
+      "path": "quake-os/memory/messages/msg-mwtoov6x-mfz1w5.json"
+    },
+    {
+      "id": "task-mwtoov75-21cpwr",
+      "category": "tasks",
+      "title": "risk: Healthcare CE and education",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.929Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "recommendation",
+        "rec-mwjkivz1-dwuze5"
+      ]
+    },
+    {
+      "id": "msg-mwtoov7c-bx65a9",
+      "category": "messages",
+      "title": "New task: risk: Healthcare CE and education",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.936Z",
+      "path": "quake-os/memory/messages/msg-mwtoov7c-bx65a9.json"
+    },
+    {
+      "id": "task-mwtoov7k-hw8wy0",
+      "category": "tasks",
+      "title": "gap: Healthcare CE and education",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.944Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "recommendation",
+        "rec-mwjkiw03-xr9c79"
+      ]
+    },
+    {
+      "id": "msg-mwtoov7r-2ppj9o",
+      "category": "messages",
+      "title": "New task: gap: Healthcare CE and education",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.951Z",
+      "path": "quake-os/memory/messages/msg-mwtoov7r-2ppj9o.json"
+    },
+    {
+      "id": "task-mwtoov80-2vfpaf",
+      "category": "tasks",
+      "title": "opportunity: Enterprise health system governance",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.960Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "recommendation",
+        "rec-mwjkiw1m-bekina"
+      ]
+    },
+    {
+      "id": "msg-mwtoov87-qq54c2",
+      "category": "messages",
+      "title": "New task: opportunity: Enterprise health system governance",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.967Z",
+      "path": "quake-os/memory/messages/msg-mwtoov87-qq54c2.json"
+    },
+    {
+      "id": "task-mwtoov8f-2jyx6g",
+      "category": "tasks",
+      "title": "risk: Fundraising and nonprofit surfaces",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:54.975Z",
+      "path": "knowledge/tasks.db"
+    },
+    {
+      "id": "msg-mwtoov8m-eyju64",
+      "category": "messages",
+      "title": "New task: risk: Fundraising and nonprofit surfaces",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.982Z",
+      "path": "quake-os/memory/messages/msg-mwtoov8m-eyju64.json"
+    },
+    {
+      "id": "task-mwtoov8t-2zrzmk",
+      "category": "tasks",
+      "title": "gap: AMS competitor landscape",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:54.989Z",
+      "path": "knowledge/tasks.db"
+    },
+    {
+      "id": "msg-mwtoov93-dcnfen",
+      "category": "messages",
+      "title": "New task: gap: AMS competitor landscape",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:54.999Z",
+      "path": "quake-os/memory/messages/msg-mwtoov93-dcnfen.json"
+    },
+    {
+      "id": "task-mwtoov9a-tl3n0b",
+      "category": "tasks",
+      "title": "opportunity: AMS competitor landscape",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:55.006Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-backlog",
+        "recommendation",
+        "rec-mwjkiw77-h59iv4"
+      ]
+    },
+    {
+      "id": "msg-mwtoov9i-3r4cmk",
+      "category": "messages",
+      "title": "New task: opportunity: AMS competitor landscape",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:55.014Z",
+      "path": "quake-os/memory/messages/msg-mwtoov9i-3r4cmk.json"
+    },
+    {
+      "id": "task-mwtoov9p-qn33tc",
+      "category": "tasks",
+      "title": "gap: Hospital association advocacy",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.021Z",
+      "path": "knowledge/tasks.db"
+    },
+    {
+      "id": "msg-mwtoov9w-hml9ki",
+      "category": "messages",
+      "title": "New task: gap: Hospital association advocacy",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:55.028Z",
+      "path": "quake-os/memory/messages/msg-mwtoov9w-hml9ki.json"
+    },
+    {
+      "id": "backlog-mwtoova7-tgx8e8",
+      "category": "lessons",
+      "title": "Backlog refresh: 21 new tasks",
+      "createdAt": "2026-11-23T19:53:55.044Z",
+      "path": "knowledge/lessons.db",
+      "tags": [
+        "backlog",
+        "auto-generated"
+      ]
+    },
+    {
+      "id": "res-mwtoovai-578fsj",
+      "category": "research",
+      "title": "AMS competitor landscape",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.050Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "competitor",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovar-jik7de",
+      "category": "recommendations",
+      "title": "gap: AMS competitor landscape",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.059Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovar-jik7de.json"
+    },
+    {
+      "id": "rec-mwtoovay-fx0c94",
+      "category": "recommendations",
+      "title": "opportunity: AMS competitor landscape",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.066Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovay-fx0c94.json"
+    },
+    {
+      "id": "res-mwtoovb7-deyz30",
+      "category": "research",
+      "title": "Hospital association advocacy",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.075Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "hospital_association",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovbh-omd7wb",
+      "category": "recommendations",
+      "title": "gap: Hospital association advocacy",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.085Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovbh-omd7wb.json"
+    },
+    {
+      "id": "rec-mwtoovbo-8arica",
+      "category": "recommendations",
+      "title": "risk: Hospital association advocacy",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.092Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovbo-8arica.json"
+    },
+    {
+      "id": "res-mwtoovbw-8265w3",
+      "category": "research",
+      "title": "Membership scale and security",
+      "agentId": "security-agent",
+      "createdAt": "2026-11-23T19:53:55.100Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "membership",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovc4-35sxzm",
+      "category": "recommendations",
+      "title": "risk: Membership scale and security",
+      "agentId": "security-agent",
+      "createdAt": "2026-11-23T19:53:55.108Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovc4-35sxzm.json"
+    },
+    {
+      "id": "res-mwtoovcd-7wqjg2",
+      "category": "research",
+      "title": "Healthcare CE and education",
+      "agentId": "healthcare-association-agent",
+      "createdAt": "2026-11-23T19:53:55.117Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "healthcare_association",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovcn-1iocjj",
+      "category": "recommendations",
+      "title": "risk: Healthcare CE and education",
+      "agentId": "healthcare-association-agent",
+      "createdAt": "2026-11-23T19:53:55.127Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovcn-1iocjj.json"
+    },
+    {
+      "id": "rec-mwtoovcu-cpgzvk",
+      "category": "recommendations",
+      "title": "gap: Healthcare CE and education",
+      "agentId": "healthcare-association-agent",
+      "createdAt": "2026-11-23T19:53:55.134Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovcu-cpgzvk.json"
+    },
+    {
+      "id": "res-mwtoovd3-f11ocs",
+      "category": "research",
+      "title": "Enterprise health system governance",
+      "agentId": "health-system-agent",
+      "createdAt": "2026-11-23T19:53:55.143Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "health_system",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovdf-tsa14d",
+      "category": "recommendations",
+      "title": "opportunity: Enterprise health system governance",
+      "agentId": "health-system-agent",
+      "createdAt": "2026-11-23T19:53:55.155Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovdf-tsa14d.json"
+    },
+    {
+      "id": "res-mwtoovdn-hs8fdh",
+      "category": "research",
+      "title": "Fundraising and nonprofit surfaces",
+      "agentId": "nonprofit-agent",
+      "createdAt": "2026-11-23T19:53:55.163Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "nonprofit",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovdw-xb9vnj",
+      "category": "recommendations",
+      "title": "risk: Fundraising and nonprofit surfaces",
+      "agentId": "nonprofit-agent",
+      "createdAt": "2026-11-23T19:53:55.172Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovdw-xb9vnj.json"
+    },
+    {
+      "id": "msg-mwtoove4-x2ossl",
+      "category": "messages",
+      "title": "Research pipeline complete",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.180Z",
+      "path": "quake-os/memory/messages/msg-mwtoove4-x2ossl.json"
+    },
+    {
+      "id": "audit-mwtooveb-jh93ju",
+      "category": "audits",
+      "title": "Scheduled compliance sweep",
+      "agentId": "compliance-agent",
+      "createdAt": "2026-11-23T19:53:55.187Z",
+      "path": "knowledge/audits.db"
+    },
+    {
+      "id": "msg-mwtoovei-yzrwkh",
+      "category": "messages",
+      "title": "Compliance sweep: APPROVED",
+      "agentId": "compliance-agent",
+      "createdAt": "2026-11-23T19:53:55.194Z",
+      "path": "quake-os/memory/messages/msg-mwtoovei-yzrwkh.json"
+    },
+    {
+      "id": "audit-mwtooveq-57smrv",
+      "category": "audits",
+      "title": "Healthcare SME critique: gap: Hospital association advocacy",
+      "agentId": "healthcare-sme-agent",
+      "createdAt": "2026-11-23T19:53:55.202Z",
+      "path": "knowledge/audits.db"
+    },
+    {
+      "id": "msg-mwtoovez-enfg3l",
+      "category": "messages",
+      "title": "SME critique: APPROVED",
+      "agentId": "healthcare-sme-agent",
+      "createdAt": "2026-11-23T19:53:55.211Z",
+      "path": "quake-os/memory/messages/msg-mwtoovez-enfg3l.json"
+    },
+    {
+      "id": "res-mwtoovf7-43nnhw",
+      "category": "research",
+      "title": "AMS competitor landscape",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.219Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "competitor",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovff-6eo834",
+      "category": "recommendations",
+      "title": "gap: AMS competitor landscape",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.227Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovff-6eo834.json"
+    },
+    {
+      "id": "rec-mwtoovfn-wt477s",
+      "category": "recommendations",
+      "title": "opportunity: AMS competitor landscape",
+      "agentId": "research-agent",
+      "createdAt": "2026-11-23T19:53:55.235Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovfn-wt477s.json"
+    },
+    {
+      "id": "res-mwtoovfv-897bd7",
+      "category": "research",
+      "title": "Hospital association advocacy",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.243Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "hospital_association",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovg5-gwwrtz",
+      "category": "recommendations",
+      "title": "gap: Hospital association advocacy",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.253Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovg5-gwwrtz.json"
+    },
+    {
+      "id": "rec-mwtoovgd-7mao4z",
+      "category": "recommendations",
+      "title": "risk: Hospital association advocacy",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.261Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovgd-7mao4z.json"
+    },
+    {
+      "id": "res-mwtoovgl-o5oxhg",
+      "category": "research",
+      "title": "Membership scale and security",
+      "agentId": "security-agent",
+      "createdAt": "2026-11-23T19:53:55.269Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "membership",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovgt-1s66ac",
+      "category": "recommendations",
+      "title": "risk: Membership scale and security",
+      "agentId": "security-agent",
+      "createdAt": "2026-11-23T19:53:55.277Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovgt-1s66ac.json"
+    },
+    {
+      "id": "res-mwtoovh2-do9nw2",
+      "category": "research",
+      "title": "Healthcare CE and education",
+      "agentId": "healthcare-association-agent",
+      "createdAt": "2026-11-23T19:53:55.286Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "healthcare_association",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovhc-y2oa9n",
+      "category": "recommendations",
+      "title": "risk: Healthcare CE and education",
+      "agentId": "healthcare-association-agent",
+      "createdAt": "2026-11-23T19:53:55.296Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovhc-y2oa9n.json"
+    },
+    {
+      "id": "rec-mwtoovhj-hredtk",
+      "category": "recommendations",
+      "title": "gap: Healthcare CE and education",
+      "agentId": "healthcare-association-agent",
+      "createdAt": "2026-11-23T19:53:55.303Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovhj-hredtk.json"
+    },
+    {
+      "id": "res-mwtoovhs-jeaaew",
+      "category": "research",
+      "title": "Enterprise health system governance",
+      "agentId": "health-system-agent",
+      "createdAt": "2026-11-23T19:53:55.312Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "health_system",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovi0-slgvjn",
+      "category": "recommendations",
+      "title": "opportunity: Enterprise health system governance",
+      "agentId": "health-system-agent",
+      "createdAt": "2026-11-23T19:53:55.320Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovi0-slgvjn.json"
+    },
+    {
+      "id": "res-mwtoovi9-njtcsp",
+      "category": "research",
+      "title": "Fundraising and nonprofit surfaces",
+      "agentId": "nonprofit-agent",
+      "createdAt": "2026-11-23T19:53:55.329Z",
+      "path": "knowledge/research.db",
+      "tags": [
+        "nonprofit",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "rec-mwtoovij-56ew4c",
+      "category": "recommendations",
+      "title": "risk: Fundraising and nonprofit surfaces",
+      "agentId": "nonprofit-agent",
+      "createdAt": "2026-11-23T19:53:55.339Z",
+      "path": "quake-os/memory/recommendations/rec-mwtoovij-56ew4c.json"
+    },
+    {
+      "id": "task-mwtoovir-curo06",
+      "category": "tasks",
+      "title": "Advocacy: Hospital association advocacy",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.347Z",
+      "path": "knowledge/tasks.db",
+      "tags": [
+        "auto-from-research"
+      ]
+    },
+    {
+      "id": "msg-mwtooviz-1ocii3",
+      "category": "messages",
+      "title": "New task: Advocacy: Hospital association advocacy",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:55.355Z",
+      "path": "quake-os/memory/messages/msg-mwtooviz-1ocii3.json"
+    },
+    {
+      "id": "msg-mwtoovj6-c90an1",
+      "category": "messages",
+      "title": "Hospital association advocacy review",
+      "agentId": "hospital-association-agent",
+      "createdAt": "2026-11-23T19:53:55.362Z",
+      "path": "quake-os/memory/messages/msg-mwtoovj6-c90an1.json"
+    },
+    {
+      "id": "dec-mwtoovji-1dc5zg",
+      "category": "decisions",
+      "title": "CTO daily health check",
+      "agentId": "cto-agent",
+      "createdAt": "2026-11-23T19:53:55.374Z",
+      "path": "knowledge/decisions.db"
+    },
+    {
+      "id": "msg-mwtoovjr-9u40mw",
+      "category": "messages",
+      "title": "CTO health check complete",
+      "agentId": "cto-agent",
+      "createdAt": "2026-11-23T19:53:55.383Z",
+      "path": "quake-os/memory/messages/msg-mwtoovjr-9u40mw.json"
+    },
+    {
+      "id": "dec-mwtoovjz-e6r0ly",
+      "category": "decisions",
+      "title": "Daily architecture review",
+      "agentId": "architecture-agent",
+      "createdAt": "2026-11-23T19:53:55.391Z",
+      "path": "knowledge/decisions.db"
+    },
+    {
+      "id": "msg-mwtoovk6-a6k53c",
+      "category": "messages",
+      "title": "Architecture review complete",
+      "agentId": "architecture-agent",
+      "createdAt": "2026-11-23T19:53:55.398Z",
+      "path": "quake-os/memory/messages/msg-mwtoovk6-a6k53c.json"
+    },
+    {
+      "id": "task-mwtoovkg-wnujiw",
+      "category": "tasks",
+      "title": "[gap] gap signals for AMS competitor landscape (high confidence)",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.408Z",
+      "path": "knowledge/tasks.db"
+    },
+    {
+      "id": "msg-mwtoovko-pizwjh",
+      "category": "messages",
+      "title": "New task: [gap] gap signals for AMS competitor landscape (high confidence)",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:55.416Z",
+      "path": "quake-os/memory/messages/msg-mwtoovko-pizwjh.json"
+    },
+    {
+      "id": "task-mwtoovkx-dqvltn",
+      "category": "tasks",
+      "title": "[opportunity] opportunity signals for AMS competitor landscape (high confidence)",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.425Z",
+      "path": "knowledge/tasks.db"
+    },
+    {
+      "id": "msg-mwtoovl4-tqddeb",
+      "category": "messages",
+      "title": "New task: [opportunity] opportunity signals for AMS competitor landscape (high confidence)",
+      "agentId": "orchestrator",
+      "createdAt": "2026-11-23T19:53:55.432Z",
+      "path": "quake-os/memory/messages/msg-mwtoovl4-tqddeb.json"
+    },
+    {
+      "id": "msg-mwtoovmf-8iqcgw",
+      "category": "messages",
+      "title": "Daily tasks ready for build",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:55.479Z",
+      "path": "quake-os/memory/messages/msg-mwtoovmf-8iqcgw.json"
+    },
+    {
+      "id": "req-mwtoovmm-2zkon2",
+      "category": "requirements",
+      "title": "gap: Hospital association advocacy",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.486Z",
+      "path": "knowledge/requirements.db",
+      "tags": [
+        "build-plan",
+        "daily-cycle"
+      ]
+    },
+    {
+      "id": "req-mwtoovmu-mvhoff",
+      "category": "requirements",
+      "title": "gap: AMS competitor landscape",
+      "agentId": "product-agent",
+      "createdAt": "2026-11-23T19:53:55.494Z",
+      "path": "knowledge/requirements.db",
+      "tags": [
+        "build-plan",
+        "daily-cycle"
+      ]
+    },
+    {
+      "id": "req-mwtoovn3-e6xmt8",
+      "category": "requirements",
+      "title": "risk: Fundraising and nonprofit surfaces",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.503Z",
+      "path": "knowledge/requirements.db",
+      "tags": [
+        "build-plan",
+        "daily-cycle"
+      ]
+    },
+    {
+      "id": "req-mwtoovna-fag8xz",
+      "category": "requirements",
+      "title": "[gap] gap signals for AMS competitor landscape (high confidence)",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.510Z",
+      "path": "knowledge/requirements.db",
+      "tags": [
+        "build-plan",
+        "daily-cycle"
+      ]
+    },
+    {
+      "id": "req-mwtoovni-ltwti5",
+      "category": "requirements",
+      "title": "[opportunity] opportunity signals for AMS competitor landscape (high confidence)",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.518Z",
+      "path": "knowledge/requirements.db",
+      "tags": [
+        "build-plan",
+        "daily-cycle"
+      ]
+    },
+    {
+      "id": "msg-mwtoovnp-0p0acf",
+      "category": "messages",
+      "title": "Build plans dispatched",
+      "agentId": "developer-agent",
+      "createdAt": "2026-11-23T19:53:55.525Z",
+      "path": "quake-os/memory/messages/msg-mwtoovnp-0p0acf.json"
+    },
+    {
+      "id": "msg-mwtoovnx-o3hl2n",
+      "category": "messages",
+      "title": "QA checklist ready",
+      "agentId": "qa-agent",
+      "createdAt": "2026-11-23T19:53:55.533Z",
+      "path": "quake-os/memory/messages/msg-mwtoovnx-o3hl2n.json"
+    },
+    {
+      "id": "audit-mwtoovo6-6wwa55",
+      "category": "audits",
+      "title": "Daily cycle QA — 5 tasks",
+      "agentId": "auditor-agent",
+      "createdAt": "2026-11-23T19:53:55.542Z",
+      "path": "knowledge/audits.db"
+    },
+    {
+      "id": "msg-mwtoovod-9j66zs",
+      "category": "messages",
+      "title": "Daily audit: NEEDS_REVISION",
+      "agentId": "auditor-agent",
+      "createdAt": "2026-11-23T19:53:55.549Z",
+      "path": "quake-os/memory/messages/msg-mwtoovod-9j66zs.json"
+    },
+    {
+      "id": "doc-mwtoovol-yv6fmu",
+      "category": "lessons",
+      "title": "Documentation sync",
+      "agentId": "documentation-agent",
+      "createdAt": "2026-11-23T19:53:55.562Z",
+      "path": "knowledge/lessons.db",
+      "tags": [
+        "documentation",
+        "sync"
+      ]
+    },
+    {
+      "id": "msg-mwtoovot-j4ohid",
+      "category": "messages",
+      "title": "Documentation sync complete",
+      "agentId": "documentation-agent",
+      "createdAt": "2026-11-23T19:53:55.565Z",
+      "path": "quake-os/memory/messages/msg-mwtoovot-j4ohid.json"
+    },
+    {
+      "id": "dec-mwtoovp7-jeradw",
+      "category": "decisions",
+      "title": "CTO daily health check",
+      "agentId": "cto-agent",
+      "createdAt": "2026-11-23T19:53:55.579Z",
+      "path": "knowledge/decisions.db"
+    },
+    {
+      "id": "msg-mwtoovpe-sydity",
+      "category": "messages",
+      "title": "CTO health check complete",
+      "agentId": "cto-agent",
+      "createdAt": "2026-11-23T19:53:55.586Z",
+      "path": "quake-os/memory/messages/msg-mwtoovpe-sydity.json"
+    },
+    {
+      "id": "dec-mwtoovpm-q7qeoh",
+      "category": "decisions",
+      "title": "Corporation board REVISE",
+      "agentId": "ceo-agent",
+      "createdAt": "2026-11-23T19:53:55.594Z",
+      "path": "knowledge/decisions.db"
+    },
+    {
+      "id": "msg-mwtoovpt-gop4np",
+      "category": "messages",
+      "title": "Board REVISE: corporation cycle",
+      "agentId": "ceo-agent",
+      "createdAt": "2026-11-23T19:53:55.601Z",
+      "path": "quake-os/memory/messages/msg-mwtoovpt-gop4np.json"
+    },
+    {
+      "id": "corp-mwtoovq0-ztv3vb",
+      "category": "lessons",
+      "title": "Corporation cycle corp-mwtoovq0-ztv3vb",
+      "createdAt": "2026-11-23T19:53:55.613Z",
       "path": "knowledge/lessons.db",
       "tags": [
         "corporation-cycle",

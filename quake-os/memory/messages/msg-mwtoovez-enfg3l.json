@@ -1,0 +1,12 @@
+{
+  "id": "msg-mwtoovez-enfg3l",
+  "from": "healthcare-sme-agent",
+  "to": "ceo-agent",
+  "subject": "SME critique: APPROVED",
+  "body": "Proceed to documentation sync\nRun pnpm quake:gates",
+  "refs": [
+    "task-mwtoov9p-qn33tc",
+    "audit-mwtooveq-57smrv"
+  ],
+  "createdAt": "2026-11-23T19:53:55.211Z"
+}
