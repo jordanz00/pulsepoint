@@ -1,0 +1,11 @@
+{
+  "id": "msg-mx3qvbh4-g7yp64",
+  "from": "orchestrator",
+  "to": "product-agent",
+  "subject": "New task: Bulk member→hospital assignment (BL-006)",
+  "body": "From research Multi-hospital enterprise governance: Health systems need parent/child org accounts, delegated admins, and consolidated reporting. OrganizationAccount model supports hospital roster today.",
+  "refs": [
+    "task-mx3qvbg9-ovmatn"
+  ],
+  "createdAt": "2026-11-30T20:52:36.952Z"
+}
