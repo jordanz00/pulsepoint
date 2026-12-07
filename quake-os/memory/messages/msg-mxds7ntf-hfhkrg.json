@@ -1,0 +1,11 @@
+{
+  "id": "msg-mxds7ntf-hfhkrg",
+  "from": "compliance-agent",
+  "to": "auditor-agent",
+  "subject": "Compliance sweep: APPROVED",
+  "body": "Proceed to documentation sync\nRun pnpm quake:gates",
+  "refs": [
+    "audit-mxds7nrv-b4er31"
+  ],
+  "createdAt": "2026-12-07T21:27:54.195Z"
+}
