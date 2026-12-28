@@ -1,0 +1,13 @@
+{
+  "id": "rec-my7mfkke-2xuydw",
+  "title": "risk: Hospital association advocacy",
+  "rationale": "lib/advocacy-dashboard.ts: * Advocacy dashboard stats — hospital-association rollups from MemberCore (real tenant data).",
+  "proposedBy": "hospital-association-agent",
+  "targetAgents": [
+    "security-agent",
+    "product-agent"
+  ],
+  "linkedTaskIds": [],
+  "priority": "P1",
+  "createdAt": "2026-12-28T18:39:10.814Z"
+}

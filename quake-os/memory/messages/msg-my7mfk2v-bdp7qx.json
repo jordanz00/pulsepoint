@@ -1,0 +1,11 @@
+{
+  "id": "msg-my7mfk2v-bdp7qx",
+  "from": "orchestrator",
+  "to": "developer-agent",
+  "subject": "New task: Advance Emergency Management to alpha",
+  "body": "Emergency rosters, readiness reports, alerting via Engage sequences.",
+  "refs": [
+    "task-my7mfk2m-2gt5u7"
+  ],
+  "createdAt": "2026-12-28T18:39:10.183Z"
+}

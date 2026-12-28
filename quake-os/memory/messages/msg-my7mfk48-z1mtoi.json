@@ -1,0 +1,11 @@
+{
+  "id": "msg-my7mfk48-z1mtoi",
+  "from": "orchestrator",
+  "to": "developer-agent",
+  "subject": "New task: Advance Integrations to alpha",
+  "body": "Vendor registry with adapter pattern; Stripe/Clerk live; workspace SSO and BI planned.",
+  "refs": [
+    "task-my7mfk40-58apch"
+  ],
+  "createdAt": "2026-12-28T18:39:10.232Z"
+}
